@@ -7,3 +7,14 @@
 !/controle_de_gastos/main.py
 !/controle_de_gastos/api/
 !/controle_de_gastos/api/**
+!/controle_de_gastos/operacoes.py
+
+# Arquivos temporários do Python
+__pycache__/
+*.py[cod]
+
+# Ambiente virtual
+.venv/
+
+# Dados locais
+movimentacoes.json
