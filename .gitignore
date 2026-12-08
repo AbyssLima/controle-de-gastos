@@ -1,20 +1,30 @@
+# Ignorar tudo na raiz por padrão
 /*
-!/.gitignore
-!/README.md
-!/controle_de_gastos/
 
+# Arquivos principais do projeto
+!/.gitignore
+!/README.MD
+!/requirements.txt
+!/controle_de_gastos/
+!/tests/
+
+# Estrutura interna da aplicação
 /controle_de_gastos/*
 !/controle_de_gastos/main.py
+!/controle_de_gastos/operacoes.py
 !/controle_de_gastos/api/
 !/controle_de_gastos/api/**
-!/controle_de_gastos/operacoes.py
 
-# Arquivos temporários do Python
+# Testes automatizados
+!/tests/**
+
+# Arquivos Python temporários
 __pycache__/
 *.py[cod]
 
-# Ambiente virtual
+# Ambientes e caches
 .venv/
+.pytest_cache/
 
 # Dados locais
 movimentacoes.json
